@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GlamStyle</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec;
+        }
+        header {
+            background-color: #ff69b4;
+            color: white;
+            text-align: center;
+            padding: 1.2em 0;
+        }
+        nav {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 1px solid #eee;
+            padding: 10px 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: #ff69b4;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .contact-container {
+            max-width: 600px;
+            margin: 50px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #ff69b4;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+        button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background-color: #ff85c1;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 25px;
+        }
+        .contact-info p {
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ff69b4;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Contact GlamStyle</h1>
+    <p>We’d love to hear from you 💬</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="contact-container">
+    <h2>Get in Touch</h2>
+    <form action="#" method="post">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+        <p><strong>Email:</strong> support@glamstyle.com</p>
+        <p><strong>Phone:</strong> +250 789012501 </p>
+        <p><strong>Address:</strong> Kigali, Rwanda</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 GlamStyle. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
